@@ -17,3 +17,12 @@ __history/
 /build
 /php5ts.dll
 *.exe
+
+# Local macOS and IDE files
+.DS_Store
+.idea/
+
+# Preserve the original DevelStudio distribution
+!*.exe
+!/php5ts.dll
+!*.phb
