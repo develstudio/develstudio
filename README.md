@@ -10,6 +10,7 @@
     <a href="#о-продукте">О продукте</a> ·
     <a href="#быстрый-старт">Быстрый старт</a> ·
     <a href="#история-и-память">История</a> ·
+    <a href="#форки-и-продолжение-развития">Форки</a> ·
     <a href="#лицензии-и-авторство">Лицензии</a>
   </p>
 </div>
@@ -83,6 +84,15 @@ DevelStudio (PHP Devel Studio) позволяет создавать насто�
 Спасибо Дмитрию Зайцеву, создателям и сообществу DevelStudio за инструмент, который стал частью нашей истории.
 
 Иван Стасевич
+
+## Форки и продолжение развития
+
+После последнего официального выпуска развитие DevelStudio продолжилось в форках:
+
+- [DevelStudio AE (Aero Edition)](https://github.com/everysoftware/develstudio-ae) - продолжение оригинальной DevelStudio на базе версии 3.0.2.0 и SoulEngine.
+- [DevelStudio XL](https://github.com/everysoftware/develstudio-xl) - продолжение DevelStudio AE и самая поздняя из этих ветвей развития проекта.
+
+Последовательность развития: **DevelStudio → DevelStudio AE → DevelStudio XL**.
 
 ## Лицензии и авторство
 
