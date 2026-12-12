@@ -1,0 +1,23 @@
+.gitignore
+  s_2a5d5c087fb57b::t_5de3ac0d9f4f39 20-28
+README.md
+  s_2a5d5c087fb57b::t_5de3ac0d9f4f39 1,3,5,7,9,11
+.gitattributes
+  s_2a5d5c087fb57b::t_bf208115964c10 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3b7be6243f3eac3e93bbf107f1952f30b2860f73",
+  "prompts": {},
+  "sessions": {
+    "s_2a5d5c087fb57b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26996-dcd7-7d50-b91b-8a17e008f4e1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
